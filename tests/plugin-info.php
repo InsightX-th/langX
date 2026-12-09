@@ -20,6 +20,9 @@ function ensure( $condition, $message ) {
 $args = (object) [ 'slug' => 'insightx-lang' ];
 $info = ISXL_Plugin_Info::info( false, 'plugin_information', $args );
 ensure( is_object( $info ), 'plugin_information returns plugin info' );
+ensure( $info->name === 'langX', 'plugin information shows langX' );
+ensure( strpos( $plugin_file, 'Plugin Name:       langX' ) !== false, 'plugin header shows langX' );
+ensure( strpos( file_get_contents( ISXL_DIR . 'assets/branding/banner.svg' ), '>langX</text>' ) !== false, 'details banner shows langX' );
 ensure( $info->tested === '7.1.5', 'WordPress tested version is shown' );
 ensure( $info->requires_php === '7.4', 'minimum PHP version is shown' );
 ensure( strpos( $plugin_file, 'Tested up to:      ' . $info->tested ) !== false, 'plugin header matches tested version' );
@@ -30,8 +33,9 @@ ensure( strpos( $info->banners['low'], 'banner.svg?ver=' ) !== false, 'versioned
 ensure( strpos( $info->icons['1x'], 'icon-128x128.png?ver=' ) !== false, 'versioned icon URL' );
 ensure( ISXL_Plugin_Info::info( false, 'plugin_information', (object) [ 'slug' => 'another-plugin' ] ) === false, 'other plugins are untouched' );
 
-$remote = (object) [ 'version' => '9.9.9', 'sections' => [ 'changelog' => '<p>Remote release</p>' ] ];
+$remote = (object) [ 'name' => 'Old release name', 'version' => '9.9.9', 'sections' => [ 'changelog' => '<p>Remote release</p>' ] ];
 $decorated = ISXL_Plugin_Info::decorate( $remote );
+ensure( $decorated->name === 'langX', 'release metadata uses the current plugin name' );
 ensure( $decorated->version === '9.9.9', 'remote release version is retained' );
 ensure( $decorated->tested === '7.1.5' && $decorated->requires_php === '7.4', 'remote modal gets compatibility fields' );
 ensure( $decorated->sections['changelog'] === '<p>Remote release</p>', 'remote changelog is retained' );

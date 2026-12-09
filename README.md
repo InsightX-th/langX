@@ -1,8 +1,8 @@
-# InsightX Lang (`insightx-lang`)
+# langX (`insightx-lang`)
 
 ปลั๊กอินหลายภาษาแบบเบาสำหรับ WordPress + WooCommerce ใช้แทน Polylang + Hyyan WooPoly ได้ในตัวเดียว หน้า admin หน้าตาเหมือน InsightX AllHub
 
-คู่มือพร้อมภาพหน้าจอจริง: [อ่านคู่มือการใช้งาน](docs/user-guide.md) หรือเปิด **InsightX Lang → User Guide** ใน WordPress Admin
+คู่มือพร้อมภาพหน้าจอจริง: [อ่านคู่มือการใช้งาน](docs/user-guide.md) หรือเปิด **langX → User Guide** ใน WordPress Admin
 
 ## ทำอะไรได้บ้าง
 
@@ -24,7 +24,7 @@
 ## ติดตั้ง
 
 1. **ปิด Polylang และ Hyyan WooPoly ก่อน** (ถ้ายังเปิดอยู่ ปลั๊กอินนี้จะไม่ทำงานและขึ้นแจ้งเตือน)
-2. เปิดใช้ InsightX Lang → เมนู **InsightX Lang** → เพิ่มภาษาแล้วบันทึก ครั้งแรกระบบจะตั้งเนื้อหาเดิมทั้งหมดเป็นภาษาหลักให้
+2. เปิดใช้ langX → เมนู **langX** → เพิ่มภาษาแล้วบันทึก ครั้งแรกระบบจะตั้งเนื้อหาเดิมทั้งหมดเป็นภาษาหลักให้
 3. ไปที่ตั้งค่า → ลิงก์ถาวร แล้วกดบันทึก 1 ครั้ง (ปกติระบบ flush ให้เอง)
 
 ## API สำหรับธีม

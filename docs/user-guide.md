@@ -1,11 +1,11 @@
-# คู่มือการใช้งาน InsightX Lang
+# คู่มือการใช้งาน langX
 
 คู่มือนี้ใช้ภาพหน้าจอจริงจากเว็บ PTN ในหน้า WordPress Admin ภาพบางภาพแสดงภาษาอังกฤษตามภาษาที่ผู้ดูแลเลือกไว้ ชื่อเมนูและตำแหน่งปุ่มอาจต่างกันเล็กน้อยเมื่อ WordPress ใช้ภาษาไทย
 
 ## 1. ตั้งค่าภาษา
 
-1. ปิด Polylang และ Hyyan WooCommerce Polylang Integration ถ้าใช้งานอยู่ เพราะ InsightX Lang จะหยุดทำงานเมื่อพบปลั๊กอินเหล่านี้
-2. ไปที่ **InsightX Lang → Settings → Languages** เลือกภาษาจากช่อง **Choose a language…** แล้วกด **Add language**
+1. ปิด Polylang และ Hyyan WooCommerce Polylang Integration ถ้าใช้งานอยู่ เพราะ langX จะหยุดทำงานเมื่อพบปลั๊กอินเหล่านี้
+2. ไปที่ **langX → Settings → Languages** เลือกภาษาจากช่อง **Choose a language…** แล้วกด **Add language**
 3. เลือกภาษาหลักที่คอลัมน์ **Default** ตรวจชื่อ, URL slug, locale และธง แล้วกด **Save languages**
 4. ภาษาหลักใช้ URL ปกติ เช่น `/about/` ส่วนภาษาอื่นใช้ slug นำหน้า เช่น `/en/about/`
 
@@ -75,4 +75,4 @@
 - ถ้าสร้างฉบับแปลใน Gutenberg ไม่ได้ ให้บันทึกหน้าปัจจุบันก่อน
 - หาก URL ไม่ทำงานหลังติดตั้ง ไปที่ **ตั้งค่า → ลิงก์ถาวร** แล้วกดบันทึกหนึ่งครั้ง
 
-คู่มือแบบโต้ตอบพร้อมสารบัญอยู่ที่ **InsightX Lang → User Guide** ใน WordPress Admin
+คู่มือแบบโต้ตอบพร้อมสารบัญอยู่ที่ **langX → User Guide** ใน WordPress Admin

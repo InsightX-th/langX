@@ -1,8 +1,8 @@
 <?php
 /**
- * Plugin Name:       InsightX Lang
+ * Plugin Name:       langX
  * Plugin URI:        https://insightx.in.th/
- * Version:           0.1.3
+ * Version:           0.1.4
  * Author:            InsightX
  * Author URI:        https://www.insightx.in.th
  * Text Domain:       insightx-lang
@@ -17,7 +17,7 @@
 
 if ( ! defined( 'ABSPATH' ) ) exit;
 
-define( 'ISXL_VERSION', '0.1.3' );
+define( 'ISXL_VERSION', '0.1.4' );
 define( 'ISXL_FILE', __FILE__ );
 define( 'ISXL_DIR', trailingslashit( plugin_dir_path( __FILE__ ) ) );
 define( 'ISXL_URL', trailingslashit( plugin_dir_url( __FILE__ ) ) );
@@ -40,10 +40,10 @@ add_action( 'plugins_loaded', function () {
     $conflicts = isxl_conflicting_plugins();
     if ( $conflicts ) {
         add_action( 'admin_notices', function () use ( $conflicts ) {
-            echo '<div class="notice notice-warning"><p><strong>InsightX Lang:</strong> '
+            echo '<div class="notice notice-warning"><p><strong>langX:</strong> '
                 . esc_html( sprintf(
                     /* translators: %s: plugin names */
-                    __( 'Deactivate %s first — InsightX Lang stays off while another multilingual plugin is active.', 'insightx-lang' ),
+                    __( 'Deactivate %s first — langX stays off while another multilingual plugin is active.', 'insightx-lang' ),
                     implode( ', ', $conflicts )
                 ) ) . '</p></div>';
         } );

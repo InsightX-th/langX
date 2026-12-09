@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: InsightX Lang 0.1.0\n"
+"Project-Id-Version: langX 0.1.0\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -438,7 +438,7 @@ msgstr ""
 
 #: insightx-lang.php
 #, php-format
-msgid "Deactivate %s first — InsightX Lang stays off while another multilingual plugin is active."
+msgid "Deactivate %s first — langX stays off while another multilingual plugin is active."
 msgstr ""
 
 #: includes/class-isxl-admin.php

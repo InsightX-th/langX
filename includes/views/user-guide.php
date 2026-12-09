@@ -39,11 +39,11 @@ $settings_url = ISXL_Admin::page_url();
                 <img src="<?php echo esc_url( ISXL_URL . 'assets/icon-128x128.png?v=' . filemtime( ISXL_DIR . 'assets/icon-128x128.png' ) ); ?>" alt="" width="46" height="46">
             </div>
             <div>
-                <h1>คู่มือการใช้งาน InsightX Lang</h1>
+                <h1>คู่มือการใช้งาน langX</h1>
                 <p class="isxl-tagline">ทำเว็บหลายภาษา ทั้งเรื่อง หน้า สินค้า WooCommerce เมนู วิดเจ็ต และข้อความของเว็บ</p>
             </div>
         </div>
-        <a class="isxl-btn isxl-btn-ghost" href="<?php echo esc_url( $settings_url ); ?>">เปิดหน้าตั้งค่า InsightX Lang <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+        <a class="isxl-btn isxl-btn-ghost" href="<?php echo esc_url( $settings_url ); ?>">เปิดหน้าตั้งค่า langX <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
     </header>
 
     <div class="isxl-guide-layout">
@@ -64,10 +64,10 @@ $settings_url = ISXL_Admin::page_url();
         <article class="isxl-guide-content">
             <section id="isxl-guide-start" aria-labelledby="isxl-guide-start-title">
                 <h2 id="isxl-guide-start-title">เริ่มต้นใช้งาน</h2>
-                <p>InsightX Lang ทำให้เนื้อหาแต่ละชิ้นมีภาษาของตัวเอง และผูกฉบับแปลของแต่ละภาษาเข้าเป็นกลุ่มเดียวกัน ภาษาหลักไม่มีคำนำหน้าใน URL เช่น <code>/about/</code> ส่วนภาษาอื่นขึ้นต้นด้วย slug ของภาษา เช่น <code>/en/about/</code></p>
+                <p>langX ทำให้เนื้อหาแต่ละชิ้นมีภาษาของตัวเอง และผูกฉบับแปลของแต่ละภาษาเข้าเป็นกลุ่มเดียวกัน ภาษาหลักไม่มีคำนำหน้าใน URL เช่น <code>/about/</code> ส่วนภาษาอื่นขึ้นต้นด้วย slug ของภาษา เช่น <code>/en/about/</code></p>
                 <ol>
-                    <li><strong>ปิด Polylang และ Hyyan WooCommerce Polylang Integration ก่อน</strong> ถ้ายังเปิดอยู่ InsightX Lang จะไม่ทำงานและขึ้นแจ้งเตือนบอก</li>
-                    <li>เปิด <strong>InsightX Lang → ตั้งค่า (Settings)</strong> แท็บ <strong>ภาษา (Languages)</strong> แล้วเพิ่มภาษาที่ต้องการ เลือกภาษาหลัก แล้วกด <strong>บันทึกภาษา (Save languages)</strong></li>
+                    <li><strong>ปิด Polylang และ Hyyan WooCommerce Polylang Integration ก่อน</strong> ถ้ายังเปิดอยู่ langX จะไม่ทำงานและขึ้นแจ้งเตือนบอก</li>
+                    <li>เปิด <strong>langX → ตั้งค่า (Settings)</strong> แท็บ <strong>ภาษา (Languages)</strong> แล้วเพิ่มภาษาที่ต้องการ เลือกภาษาหลัก แล้วกด <strong>บันทึกภาษา (Save languages)</strong></li>
                     <li>บันทึกครั้งแรก ระบบจะตั้งเนื้อหาเดิมทั้งหมดเป็นภาษาหลักให้เอง</li>
                     <li>แปลหน้าแรก และหน้าที่ใช้บ่อย (เกี่ยวกับเรา ติดต่อเรา ร้านค้า ตะกร้า ชำระเงิน) เป็นภาษาอื่น</li>
                     <li>ตั้งเมนูของแต่ละภาษา และใส่ตัวสลับภาษาใน header</li>
@@ -250,7 +250,7 @@ $settings_url = ISXL_Admin::page_url();
                 <details><summary>ฉบับแปลของสินค้าไม่มีหมวดหมู่</summary><p>หมวดหมู่นั้นยังไม่ได้แปลตอนสร้างฉบับแปล แปลหมวดหมู่ก่อน แล้วเลือกหมวดหมู่ภาษาเดียวกันในฉบับแปลเอง</p></details>
                 <details><summary>สต็อกไม่ลดพร้อมกันทุกภาษา</summary><p>ตรวจว่าเปิดการจัดการสต็อกของร้าน (WooCommerce → ตั้งค่า → สินค้า → คลังสินค้า) และติ๊ก <strong>สต็อก</strong> ไว้ในแท็บ WooCommerce ของปลั๊กอินนี้</p></details>
                 <details><summary>ข้อความของธีมไม่เปลี่ยนภาษา</summary><p>ถ้าเป็นข้อความที่ตั้งใน Customizer ให้ติ๊กในการ์ดข้อความของธีม แล้วแปลในแท็บข้อความ ถ้าเป็นข้อความในโค้ดธีม ธีมต้องมีไฟล์แปล (.mo) ของ Locale นั้น หรือให้นักพัฒนาใช้ <code>isxl_register_string()</code></p></details>
-                <details><summary>ต้องการกลับไปใช้ Polylang</summary><p>ปิด InsightX Lang แล้วเปิด Polylang ข้อมูลภาษาของสองปลั๊กอินเก็บแยกกัน ไม่ทับกัน แต่ฉบับแปลที่สร้างใน InsightX Lang จะไม่ผูกกันใน Polylang</p></details>
+                <details><summary>ต้องการกลับไปใช้ Polylang</summary><p>ปิด langX แล้วเปิด Polylang ข้อมูลภาษาของสองปลั๊กอินเก็บแยกกัน ไม่ทับกัน แต่ฉบับแปลที่สร้างใน langX จะไม่ผูกกันใน Polylang</p></details>
             </section>
             <a class="isxl-guide-back-top" href="#isxl-guide-top">กลับไปด้านบน</a>
         </article>

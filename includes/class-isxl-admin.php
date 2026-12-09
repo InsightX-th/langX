@@ -45,8 +45,8 @@ class ISXL_Admin {
     }
 
     public static function menu() {
-        $hook = add_menu_page( 'InsightX Lang', 'InsightX Lang', 'manage_options', self::SLUG, [ __CLASS__, 'render' ], 'dashicons-translation', 81 );
-        add_submenu_page( self::SLUG, 'InsightX Lang', __( 'Settings', 'insightx-lang' ), 'manage_options', self::SLUG, [ __CLASS__, 'render' ] );
+        $hook = add_menu_page( 'langX', 'langX', 'manage_options', self::SLUG, [ __CLASS__, 'render' ], 'dashicons-translation', 81 );
+        add_submenu_page( self::SLUG, 'langX', __( 'Settings', 'insightx-lang' ), 'manage_options', self::SLUG, [ __CLASS__, 'render' ] );
         $guide = add_submenu_page( self::SLUG, __( 'User Guide', 'insightx-lang' ), __( 'User Guide', 'insightx-lang' ), 'manage_options', self::GUIDE_SLUG, [ __CLASS__, 'render_guide' ] );
         add_action( 'admin_print_styles-' . $hook, [ __CLASS__, 'assets' ] );
         add_action( 'admin_print_styles-' . $guide, [ __CLASS__, 'guide_assets' ] );
@@ -80,7 +80,7 @@ class ISXL_Admin {
         if ( ISXL_Model::has_languages() || ! current_user_can( 'manage_options' ) ) return;
         $screen = get_current_screen();
         if ( $screen && strpos( (string) $screen->id, self::SLUG ) !== false ) return;
-        echo '<div class="notice notice-info"><p><strong>InsightX Lang:</strong> '
+        echo '<div class="notice notice-info"><p><strong>langX:</strong> '
             . esc_html__( 'Add your languages to start translating.', 'insightx-lang' )
             . ' <a href="' . esc_url( self::page_url() ) . '">' . esc_html__( 'Open settings', 'insightx-lang' ) . '</a></p></div>';
     }
@@ -292,7 +292,7 @@ class ISXL_Admin {
                             <img src="<?php echo esc_url( ISXL_URL . 'assets/icon-128x128.png?v=' . filemtime( ISXL_DIR . 'assets/icon-128x128.png' ) ); ?>" alt="" width="46" height="46">
                         </div>
                         <div>
-                            <h1>InsightX Lang</h1>
+                            <h1>langX</h1>
                             <p class="isxl-tagline"><?php esc_html_e( 'Multilingual posts, pages, products, menus, widgets and strings', 'insightx-lang' ); ?></p>
                         </div>
                     </div>
